@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "SignBridge AI",
+  "version": "2.0.0",
+  "description": "Real-time Hindi-to-ISL translator for YouTube with 3D avatar.",
+
+  "permissions": ["sidePanel", "tabs", "scripting"],
+  "host_permissions": ["https://www.youtube.com/*", "https://models.readyplayer.me/*"],
+
+  "side_panel": { "default_path": "sidepanel.html" },
+
+  "background": { "service_worker": "background.js" },
+
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js":      ["content.js"],
+      "run_at":  "document_idle"
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["audio-processor.js", "overlay.html", "timeline.json"],
+      "matches":   ["https://www.youtube.com/*"]
+    }
+  ],
+
+  "action": {
+    "default_title": "Open SignBridge AI",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}

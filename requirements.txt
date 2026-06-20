@@ -1,0 +1,41 @@
+# ──────────────────────────────────────────────
+# SignBridge AI — Python dependencies
+# ──────────────────────────────────────────────
+
+# Web framework & server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+websockets>=12.0          # async WebSocket transport used by uvicorn
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Deepgram live streaming SDK (official)
+deepgram-sdk>=3.5.0,<4.0.0       # v4+ (incl v7) has a completely different API
+
+# Neo4j AuraDB driver
+neo4j>=5.19.0
+
+# LangGraph pipeline + Google Gemini
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+google-generativeai>=0.8.0
+protobuf>=4.21.0               # required by google.generativeai & langchain-google-genai
+
+# HuggingFace Transformers + audio pipeline deps
+transformers>=4.40.0
+torch>=2.2.0              # CPU build; use torch with CUDA extras for GPU
+torchaudio>=2.2.0         # needed by some audio pipelines
+librosa>=0.10.1           # audio resampling / feature helpers
+soundfile>=0.12.1         # file-format backend for librosa
+
+# Numerical computing
+numpy>=1.26.0
+
+# (Optional) Accelerate – speeds up HuggingFace model loading
+accelerate>=0.29.0
+
+# Motion-capture ingestion (mocap_ingest.py) — turns real ISL videos into clips
+mediapipe>=0.10.9         # Holistic: 3D pose + hand + face landmarks
+opencv-python>=4.9.0      # video frame decoding

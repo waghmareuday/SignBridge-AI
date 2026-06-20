@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignBridge AI</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+
+  <!--
+    Import Map — resolves 'three' and 'three/addons/' to local vendor files.
+    Required local files:
+      vendor/three.module.min.js          ← three@0.168.0
+      vendor/addons/loaders/GLTFLoader.js
+    And the 3D model:
+      models/avatar.glb                   ← Mixamo-rigged full-body GLB
+  -->
+  <!-- Three.js is imported directly via relative paths in renderer.js -->
+</head>
+
+<body>
+  <div id="app">
+
+    <!-- ── Header ──────────────────────────────────────────── -->
+    <header id="header">
+      <div class="brand">
+        <div class="brand-icon">🤟</div>
+        <span class="brand-name">SignBridge AI</span>
+      </div>
+      <div id="conn-status">
+        <span class="dot"></span>
+        <span id="conn-label">Disconnected</span>
+      </div>
+    </header>
+
+    <!-- ── 3D Canvas ───────────────────────────────────────── -->
+    <div id="canvas-wrap">
+      <canvas id="three-canvas"></canvas>
+
+      <!-- Shown until avatar.glb is placed in /models/ -->
+      <div id="model-placeholder">
+        <div class="placeholder-icon">🧍</div>
+        <p>Place <code>avatar.glb</code> in<br><code>extension/models/</code><br>and reload.</p>
+      </div>
+
+      <!-- ISL gloss chips (top of canvas) -->
+      <div id="gloss-ribbon"></div>
+
+      <!-- Emotion badge (top-right) -->
+      <div id="emotion-badge"></div>
+
+      <!-- Transcript overlay (bottom gradient) -->
+      <div id="transcript-bar">
+        <span id="transcript-text">Waiting for YouTube audio…</span>
+      </div>
+    </div>
+
+    <!-- ── Stats strip ─────────────────────────────────────── -->
+    <div id="controls">
+
+      <!-- Avatar picker (personalization) -->
+      <div id="avatar-bar" style="display:flex;gap:6px;align-items:center;padding:6px 8px;">
+        <select id="avatar-select" style="flex:0 0 auto;background:#1a1a2e;color:#e8e8ff;border:1px solid #2a2a44;border-radius:6px;padding:4px 6px;font-size:11px;">
+          <option value="models/woman.glb">Woman</option>
+          <option value="models/avatar.glb">Default avatar</option>
+          <option value="custom">Custom (Ready Player Me)…</option>
+        </select>
+        <input id="avatar-url" type="text" placeholder="https://models.readyplayer.me/&lt;id&gt;.glb"
+               style="display:none;flex:1 1 auto;min-width:0;background:#1a1a2e;color:#e8e8ff;border:1px solid #2a2a44;border-radius:6px;padding:4px 6px;font-size:11px;" />
+        <button id="avatar-apply" style="flex:0 0 auto;background:linear-gradient(135deg,#7c6dfa,#38bdf8);color:#fff;border:none;border-radius:6px;padding:5px 10px;font-size:11px;font-weight:700;cursor:pointer;">Apply</button>
+      </div>
+
+      <div id="stats-row">
+        <div class="stat-chip">
+          <span class="stat-label">Gestures played</span>
+          <span class="stat-value" id="stat-gestures">0</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-label">Queue depth</span>
+          <span class="stat-value" id="stat-queue">0</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-label">FPS</span>
+          <span class="stat-value" id="stat-fps">—</span>
+        </div>
+      </div>
+
+      <p style="font-size:11px;color:rgba(240,240,255,0.35);text-align:center;padding:4px 0 8px;">
+        Open a Hindi YouTube video and click <strong style="color:#7c6dfa">🤟 Translate to ISL</strong>
+      </p>
+    </div>
+
+  </div>
+
+  <!-- renderer.js handles Three.js scene, WebSocket, and animation queue -->
+  <script type="module" src="renderer.js"></script>
+</body>
+</html>

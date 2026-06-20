@@ -1,0 +1,333 @@
+/* ============================================================
+   SignBridge AI — Side Panel Styles
+   Premium dark UI with glassmorphism & neon accents
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Reset & base ───────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg-deep:      #06060f;
+  --bg-card:      rgba(255,255,255,0.04);
+  --border:       rgba(255,255,255,0.08);
+  --accent:       #7c6dfa;
+  --accent-glow:  rgba(124,109,250,0.35);
+  --accent2:      #38bdf8;
+  --danger:       #f87171;
+  --success:      #4ade80;
+  --text-primary: #f0f0ff;
+  --text-muted:   rgba(240,240,255,0.45);
+  --radius:       14px;
+  --panel-w:      380px;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13px;
+  overflow: hidden;
+}
+
+/* ── Layout shell ───────────────────────────────────────────── */
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: relative;
+}
+
+/* ── Header ─────────────────────────────────────────────────── */
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 10px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(6,6,15,0.9);
+  backdrop-filter: blur(12px);
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+#header .brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#header .brand-icon {
+  width: 28px; height: 28px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px;
+}
+
+#header .brand-name {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Connection status pill */
+#conn-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: all 0.3s;
+}
+
+#conn-status .dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition: all 0.3s;
+}
+
+#conn-status.connected   { color: var(--success); border-color: rgba(74,222,128,0.3); }
+#conn-status.connected .dot { background: var(--success); box-shadow: 0 0 6px var(--success); }
+#conn-status.error       { color: var(--danger);  border-color: rgba(248,113,113,0.3); }
+#conn-status.error .dot  { background: var(--danger); }
+
+/* ── Canvas area (Three.js fills this) ─────────────────────── */
+#canvas-wrap {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 30%, rgba(124,109,250,0.06) 0%, transparent 70%);
+}
+
+#three-canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* No-model overlay */
+#model-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--text-muted);
+  font-size: 12px;
+  text-align: center;
+  padding: 24px;
+  pointer-events: none;
+}
+
+#model-placeholder .placeholder-icon { font-size: 40px; opacity: 0.5; }
+#model-placeholder p { max-width: 220px; line-height: 1.6; }
+
+/* ── Gloss ribbon (top of canvas) ───────────────────────────── */
+#gloss-ribbon {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.gloss-chip {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border: 1px solid rgba(124,109,250,0.4);
+  background: rgba(124,109,250,0.15);
+  color: var(--accent);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s;
+}
+
+.gloss-chip.active {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 0 14px var(--accent-glow);
+  border-color: var(--accent);
+}
+
+/* Emotion badge (top-right of canvas) */
+#emotion-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+  z-index: 5;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+#emotion-badge.visible { opacity: 1; }
+
+/* ── Transcript bar ─────────────────────────────────────────── */
+#transcript-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0; right: 0;
+  padding: 10px 14px;
+  background: linear-gradient(0deg, rgba(6,6,15,0.95) 0%, transparent 100%);
+  backdrop-filter: blur(4px);
+  z-index: 5;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+#transcript-text {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-style: italic;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+
+#transcript-text.active {
+  color: var(--text-primary);
+  font-style: normal;
+}
+
+/* ── Controls panel ─────────────────────────────────────────── */
+#controls {
+  padding: 12px 14px;
+  border-top: 1px solid var(--border);
+  background: rgba(6,6,15,0.95);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* Start / Stop button */
+#btn-record {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, var(--accent), #5b4fe8);
+  color: #fff;
+  box-shadow: 0 4px 20px var(--accent-glow);
+  letter-spacing: 0.2px;
+}
+
+#btn-record:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 26px var(--accent-glow);
+}
+
+#btn-record:active:not(:disabled) { transform: translateY(0); }
+
+#btn-record.recording {
+  background: linear-gradient(135deg, var(--danger), #c0392b);
+  box-shadow: 0 4px 20px rgba(248,113,113,0.35);
+  animation: pulse-record 2s ease-in-out infinite;
+}
+
+@keyframes pulse-record {
+  0%, 100% { box-shadow: 0 4px 20px rgba(248,113,113,0.35); }
+  50%       { box-shadow: 0 4px 30px rgba(248,113,113,0.6);  }
+}
+
+#btn-record:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Server URL row */
+#server-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+#server-row label {
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+#input-server {
+  flex: 1;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: 'Inter', monospace;
+  font-size: 11px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#input-server:focus { border-color: var(--accent); }
+
+/* Stats row */
+#stats-row {
+  display: flex;
+  gap: 8px;
+}
+
+.stat-chip {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.stat-chip .stat-label {
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.stat-chip .stat-value {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+}

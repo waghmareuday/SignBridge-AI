@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# logs
+*.log
+
+# local editor/agent settings
+.claude/
+
+# large / third-party / regenerable inputs (the built artifacts in offline/build
+# and extension/timeline.json ARE committed, so the demo still runs without these)
+offline/avatar_candidates/
+offline/mocap_src/
+offline/models/
+
+# stray duplicate model dir (extension/models/ is the one used)
+/model/

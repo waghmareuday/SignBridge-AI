@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignBridge Overlay</title>
+  <style>
+    :root { --accent:#7c6dfa; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html, body { width:100%; height:100%; overflow:hidden; background:transparent;
+      font-family:Inter, system-ui, "Segoe UI", sans-serif; }
+
+    /* The whole overlay card */
+    #overlay-card {
+      position:relative; width:100%; height:100%;
+      background:linear-gradient(160deg,#0f1020 0%, #1a1130 100%);
+      border-radius:14px; overflow:hidden;
+      box-shadow:0 10px 40px rgba(0,0,0,.55);
+      display:flex; flex-direction:column;
+    }
+
+    /* Avatar viewport fills the card; canvas is transparent over the gradient */
+    #canvas-wrap { position:relative; flex:1 1 auto; min-height:0; }
+    #three-canvas { width:100%; height:100%; display:block; }
+
+    /* Top-left brand + emotion badge */
+    #brand { position:absolute; top:8px; left:10px; z-index:3;
+      font-size:11px; font-weight:800; letter-spacing:.3px; color:#fff;
+      background:rgba(124,109,250,.85); padding:3px 9px; border-radius:20px; }
+    #emotion-badge { position:absolute; top:8px; right:10px; z-index:3;
+      font-size:11px; font-weight:700; color:#fff; text-transform:capitalize;
+      background:rgba(0,0,0,.45); padding:3px 9px; border-radius:20px;
+      opacity:0; transition:opacity .25s; }
+    #emotion-badge.visible { opacity:1; }
+
+    /* Bottom caption strip: gloss chips + Hindi transcript */
+    #caption { flex:0 0 auto; padding:8px 10px 10px;
+      background:rgba(8,8,18,.78); backdrop-filter:blur(6px);
+      border-top:1px solid rgba(124,109,250,.25); }
+    #gloss-ribbon { display:flex; flex-wrap:wrap; gap:5px; margin-bottom:6px; min-height:22px; }
+    .gloss-chip { font-size:11px; font-weight:700; color:#cfc8ff;
+      background:rgba(124,109,250,.18); border:1px solid rgba(124,109,250,.35);
+      padding:2px 8px; border-radius:12px; transition:all .15s; }
+    .gloss-chip.active { color:#fff; background:var(--accent);
+      border-color:var(--accent); transform:scale(1.06); }
+    #transcript-text { font-size:13px; line-height:1.4; color:#e8e6f5;
+      opacity:.55; transition:opacity .2s; }
+    #transcript-text.active { opacity:1; }
+
+    /* Drag handle hint */
+    #drag-hint { position:absolute; bottom:64px; right:8px; z-index:3;
+      font-size:10px; color:rgba(255,255,255,.4); }
+  </style>
+</head>
+<body>
+  <div id="overlay-card">
+    <div id="brand">🤟 SignBridge ISL</div>
+    <div id="emotion-badge"></div>
+    <div id="canvas-wrap">
+      <canvas id="three-canvas"></canvas>
+    </div>
+    <div id="caption">
+      <div id="gloss-ribbon"></div>
+      <div id="transcript-text"></div>
+    </div>
+  </div>
+
+  <!-- Reuses the full avatar engine; PLAYBACK_MODE is enabled by ?overlay=1
+       in the page URL (set by content.js when it injects this iframe). -->
+  <script type="module" src="renderer.js"></script>
+</body>
+</html>

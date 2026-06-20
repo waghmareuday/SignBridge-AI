@@ -1,0 +1,481 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 2080,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Pun toon kids."
+    } ]
+  }, {
+    "tStartMs": 5200,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "Reality of TV..."
+    } ]
+  }, {
+    "tStartMs": 7120,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "Once upon a time,\nmany children used to..."
+    } ]
+  }, {
+    "tStartMs": 10280,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "study in 3rd standard of a school."
+    } ]
+  }, {
+    "tStartMs": 12880,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "In the same class, two friends, Ansh\nand Vanshika, also studied."
+    } ]
+  }, {
+    "tStartMs": 17760,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "Both of them liked watching\nTV very much."
+    } ]
+  }, {
+    "tStartMs": 21720,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "They used to imitate\nwhat they saw on TV."
+    } ]
+  }, {
+    "tStartMs": 26280,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "I can jump from so high,\nlike Ironman."
+    } ]
+  }, {
+    "tStartMs": 32240,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "That's it? I can jump from higher\nlevel just like Captain America."
+    } ]
+  }, {
+    "tStartMs": 40320,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "I watched a movie yesterday."
+    } ]
+  }, {
+    "tStartMs": 42240,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "In that movie,\nSpiderman climbed a wall..."
+    } ]
+  }, {
+    "tStartMs": 46640,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "with the help of a thin string."
+    } ]
+  }, {
+    "tStartMs": 48400,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "Yes! I too have watched that movie."
+    } ]
+  }, {
+    "tStartMs": 50600,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "Firstly, he climbed the wall..."
+    } ]
+  }, {
+    "tStartMs": 52400,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "then he jumped from the wall."
+    } ]
+  }, {
+    "tStartMs": 54360,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "He didn't get a single scratch."
+    } ]
+  }, {
+    "tStartMs": 56240,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "Then, we can also jump like that.\n- Yes!"
+    } ]
+  }, {
+    "tStartMs": 59440,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "Tomorrow, I'll get a rope\nto jump off like that."
+    } ]
+  }, {
+    "tStartMs": 61960,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "We'll climb the wall first,\nusing the rope..."
+    } ]
+  }, {
+    "tStartMs": 64600,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "Then,\nwe'll jump off on the another side."
+    } ]
+  }, {
+    "tStartMs": 66960,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "We'll have so much fun."
+    } ]
+  }, {
+    "tStartMs": 71640,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "Next morning,\nbefore leaving the house, Ansh..."
+    } ]
+  }, {
+    "tStartMs": 75200,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "kept a thin rope in his school bag."
+    } ]
+  }, {
+    "tStartMs": 78960,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "And he left for the school."
+    } ]
+  }, {
+    "tStartMs": 81320,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "Early in the morning..."
+    } ]
+  }, {
+    "tStartMs": 82520,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "when all the kids were praying\nin the praying ground..."
+    } ]
+  }, {
+    "tStartMs": 85840,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "Ansh and Vanshika went to a tall\nwall in the school premises."
+    } ]
+  }, {
+    "tStartMs": 91000,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "Firstly, we'll have to tie\nthis rope from the top."
+    } ]
+  }, {
+    "tStartMs": 94000,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Saying this,\nboth of them went to the terrace."
+    } ]
+  }, {
+    "tStartMs": 96800,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "They tied the rope to\na heavy object..."
+    } ]
+  }, {
+    "tStartMs": 99360,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "on the terrace and came downstairs."
+    } ]
+  }, {
+    "tStartMs": 101760,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "Let's go! Now just like Spiderman,\nwe shall too..."
+    } ]
+  }, {
+    "tStartMs": 104560,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "climb to the terrace using the rope."
+    } ]
+  }, {
+    "tStartMs": 106760,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "I'll go first."
+    } ]
+  }, {
+    "tStartMs": 108280,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "Vanshika held the rope\nand started climbing."
+    } ]
+  }, {
+    "tStartMs": 112040,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "But she was unable to\nclimb using the rope."
+    } ]
+  }, {
+    "tStartMs": 115040,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "By seeing this, Ansh said..."
+    } ]
+  }, {
+    "tStartMs": 117200,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "You won't be able to do it...\nLet me try now."
+    } ]
+  }, {
+    "tStartMs": 119760,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "Ansh took the rope from Vanshika."
+    } ]
+  }, {
+    "tStartMs": 121920,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "And he started climbing on the rope."
+    } ]
+  }, {
+    "tStartMs": 124120,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "But the rope was very thin."
+    } ]
+  }, {
+    "tStartMs": 126320,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "That's why it broke\nwith little pull."
+    } ]
+  }, {
+    "tStartMs": 130760,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "What have you done?\nYou just broke the rope!"
+    } ]
+  }, {
+    "tStartMs": 134400,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "No worries! So what, if we cannot\nclimb up like Spiderman..."
+    } ]
+  }, {
+    "tStartMs": 138880,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "at least we can jump off the\nterrace like him. - Yes!"
+    } ]
+  }, {
+    "tStartMs": 141760,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "Now both of them went to the terrace\nto jump off like Spiderman."
+    } ]
+  }, {
+    "tStartMs": 146720,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Let's go! Let's jump together."
+    } ]
+  }, {
+    "tStartMs": 149400,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "Saying so, they moved ahead to jump."
+    } ]
+  }, {
+    "tStartMs": 152840,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "At that very moment, their teacher\nsaw them from a distance."
+    } ]
+  }, {
+    "tStartMs": 156480,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Teacher screamed to stop them."
+    } ]
+  }, {
+    "tStartMs": 159080,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "Ansh!...\nVanshika! Move away from the wall."
+    } ]
+  }, {
+    "tStartMs": 163000,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "On teacher's command,\nthey moved back."
+    } ]
+  }, {
+    "tStartMs": 166680,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "The teacher came closer\nto them and said..."
+    } ]
+  }, {
+    "tStartMs": 168880,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "what were you doing here?"
+    } ]
+  }, {
+    "tStartMs": 170360,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "We were about to jump off the\nterrace like Spiderman."
+    } ]
+  }, {
+    "tStartMs": 174440,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Yes! we watched it on TV."
+    } ]
+  }, {
+    "tStartMs": 176840,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "Spiderman jumped from the top."
+    } ]
+  }, {
+    "tStartMs": 178640,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "And he didn't get injured."
+    } ]
+  }, {
+    "tStartMs": 179880,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "Then the teacher explained to them."
+    } ]
+  }, {
+    "tStartMs": 182720,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "Okay! But, that was on the TV kids."
+    } ]
+  }, {
+    "tStartMs": 185440,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "And many things are not real on TV."
+    } ]
+  }, {
+    "tStartMs": 188200,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Many things are fictitious and fake."
+    } ]
+  }, {
+    "tStartMs": 190160,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "Which are made just\nfor entertainment."
+    } ]
+  }, {
+    "tStartMs": 193520,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Hence, we should never..."
+    } ]
+  }, {
+    "tStartMs": 195680,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "imitate the things shown on TV."
+    } ]
+  }, {
+    "tStartMs": 199240,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "Children understood when teacher\nexplained to them."
+    } ]
+  }, {
+    "tStartMs": 202440,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "Sorry teacher!\nwe understood what you just said."
+    } ]
+  }, {
+    "tStartMs": 205440,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Now, we'll never ever imitate\nthe things shown on TV."
+    } ]
+  }, {
+    "tStartMs": 208920,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "Thus, Ansh and Vansika..."
+    } ]
+  }, {
+    "tStartMs": 211360,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "understood the reality of TV."
+    } ]
+  }, {
+    "tStartMs": 213040,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "They never imitated actions\nshown on TV."
+    } ]
+  }, {
+    "tStartMs": 218000,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "Children!\nThe moral of the story is..."
+    } ]
+  }, {
+    "tStartMs": 222080,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "Whatever is shown on TV is just\nfor our entertainment."
+    } ]
+  }, {
+    "tStartMs": 228080,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "we should watch it just\nfor entertainment..."
+    } ]
+  }, {
+    "tStartMs": 232760,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "and shouldn't imitate\nit in our real lives."
+    } ]
+  }, {
+    "tStartMs": 236040,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "If you like our videos..."
+    } ]
+  }, {
+    "tStartMs": 238400,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "Like... Comment..."
+    } ]
+  }, {
+    "tStartMs": 240560,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "and Subscribe."
+    } ]
+  } ]
+}
